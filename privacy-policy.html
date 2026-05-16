@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — Scanio</title>
+  <style>
+    :root {
+      --primary: #1E40AF;
+      --text: #1a1a2e;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #60a5fa;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --bg: #0f172a;
+        --card: #1e293b;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #1E40AF, #3b82f6);
+      color: white;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p { margin-top: 8px; opacity: 0.85; font-size: 0.95rem; }
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 4px 14px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2 .icon { font-size: 1.2rem; }
+    p, li { color: var(--muted); font-size: 0.93rem; margin-bottom: 8px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .highlight {
+      background: rgba(30, 64, 175, 0.07);
+      border-left: 3px solid var(--primary);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 12px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📄 Politique de confidentialité</h1>
+  <p>Scanio — Application de numérisation intelligente</p>
+  <span class="badge">Dernière mise à jour : mai 2025</span>
+</header>
+
+<main>
+
+  <section>
+    <h2><span class="icon">👋</span> Introduction</h2>
+    <p>
+      Bienvenue sur <strong>Scanio</strong>. Cette politique de confidentialité explique comment nous
+      collectons, utilisons et protégeons vos données lorsque vous utilisez notre application mobile.
+    </p>
+    <p>En utilisant Scanio, vous acceptez les pratiques décrites dans cette politique.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🔒</span> Données que nous ne collectons pas</h2>
+    <p>Scanio est conçu pour respecter votre vie privée. Nous ne collectons <strong>aucune donnée personnelle</strong> :</p>
+    <ul>
+      <li>Aucun compte utilisateur, aucune inscription, aucun e-mail</li>
+      <li>Aucune donnée biométrique ou de localisation</li>
+      <li>Aucun contenu de vos documents n'est transmis à nos serveurs</li>
+      <li>Aucun partage de données avec des tiers à des fins de marketing</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="icon">📂</span> Stockage local des données</h2>
+    <p>Tous vos documents numérisés sont <strong>stockés exclusivement sur votre appareil</strong> :</p>
+    <ul>
+      <li>Images scannées et fichiers PDF générés</li>
+      <li>Texte extrait par OCR (reconnaissance optique de caractères)</li>
+      <li>Métadonnées des documents (titre, date, nombre de pages)</li>
+    </ul>
+    <div class="highlight">
+      Ces données ne quittent jamais votre appareil sans votre action explicite (ex. : partage d'un fichier).
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon">🤖</span> Intelligence artificielle (Gemini)</h2>
+    <p>
+      Scanio utilise <strong>Google Gemini</strong> via Firebase AI pour les fonctionnalités d'analyse IA
+      (résumé, questions-réponses, traduction, extraction de données).
+    </p>
+    <ul>
+      <li>Le texte extrait est envoyé à l'API Gemini uniquement lors de l'utilisation explicite de ces fonctionnalités</li>
+      <li>Ces échanges sont régis par la <a href="https://policies.google.com/privacy" target="_blank">politique de confidentialité de Google</a></li>
+      <li>Aucun contenu n'est stocké de notre côté</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="icon">📊</span> Données d'utilisation anonymes</h2>
+    <p>Nous utilisons <strong>Firebase Analytics</strong> et <strong>Firebase Crashlytics</strong> pour améliorer l'application :</p>
+    <ul>
+      <li>Données d'utilisation agrégées et anonymisées (ex. : nombre de scans, fonctionnalités utilisées)</li>
+      <li>Rapports de plantages automatiques sans information personnelle</li>
+    </ul>
+    <p>Ces données sont collectées par Google et régies par leur politique de confidentialité.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon">📢</span> Publicités</h2>
+    <p>
+      Scanio affiche des publicités via <strong>Google AdMob</strong>. AdMob peut utiliser des identifiants
+      publicitaires de votre appareil pour afficher des publicités personnalisées.
+    </p>
+    <ul>
+      <li>Vous pouvez limiter la personnalisation dans les paramètres de votre appareil</li>
+      <li>Les publicités sont régies par la <a href="https://policies.google.com/privacy" target="_blank">politique de confidentialité de Google</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="icon">🛡️</span> Sécurité</h2>
+    <p>
+      Nous appliquons les meilleures pratiques pour protéger vos données locales. Cependant,
+      aucune méthode de transmission ou de stockage électronique n'est sûre à 100 %.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">👦</span> Protection des mineurs</h2>
+    <p>
+      Scanio n'est pas destiné aux enfants de moins de 13 ans. Nous ne collectons
+      sciemment aucune donnée d'enfants.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">✏️</span> Modifications de cette politique</h2>
+    <p>
+      Nous pouvons mettre à jour cette politique périodiquement. Les changements importants seront
+      communiqués via une mise à jour de l'application. La date de dernière modification est
+      indiquée en haut de cette page.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">📬</span> Nous contacter</h2>
+    <p>Pour toute question concernant cette politique de confidentialité :</p>
+    <div class="highlight">
+      <strong>Email :</strong> <a href="mailto:farozbytech224@gmail.com">farozbytech224@gmail.com</a><br/>
+      <strong>Application :</strong> Scanio<br/>
+      <strong>Développeur :</strong> Farozby
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2025 Scanio — Farozby. Tous droits réservés.
+</footer>
+
+</body>
+</html>
